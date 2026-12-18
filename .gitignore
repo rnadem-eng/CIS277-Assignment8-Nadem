@@ -1,0 +1,7 @@
+dispatch
+student_tests
+*.o
+*.dSYM/
+.DS_Store
+__pycache__/
+.vscode/
